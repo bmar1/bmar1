@@ -8,9 +8,9 @@ third year at Seneca · Ontario gov SWE co-op · **incoming at Infotech, winter 
 
 ## lately
 
-**agentic engineering** · i put time into the repo itself. clear rules, repeatable tests, and diffs i can review give me a reason to trust my agents. at Ontario gov, Playwright + Pixelmatch checked our React + ASP.NET migration against production.
+**agentic engineering** · i put too much time into the repo itself. clear rules, repeatable tests, and diffs i can review give me a reason to trust my agents. at Ontario gov, Playwright checked our React + ASP.NET migration against production and i continually built systems around repeated errors.
 
-**[AWS Seneca ↗](https://awsseneca.com/)** · i started it because i wanted people to figure out cloud with. now we're 90+ builders running hands-on labs, getting apps online, and helping each other when stuff breaks.
+**[AWS Seneca ↗](https://awsseneca.com/)** · i started it because i wanted to give people an edge. now we're 90+ builders running hands-on labs, getting apps online, and helping each other when stuff breaks.
 
 ## stuff i built
 
