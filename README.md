@@ -2,7 +2,7 @@
 
 i like building stuff that makes someone's day a little easier. if it helps one person find an apartment or get their first app online, that's enough for me.
 
-third year at Seneca · Ontario gov SWE co-op · **incoming at Infotech, winter '27**
+third year at Seneca · Infotech SWE co-op 
 
 **[LinkedIn ↗](https://linkedin.com/in/bmar1/)** · [portfolio](https://bilalumar.dev/)
 
